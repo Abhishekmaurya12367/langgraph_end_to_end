@@ -10,8 +10,6 @@ from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.config import get_stream_writer
 
 load_dotenv()
-
-
 # 1. Initialize LLM
 
 llm = ChatOpenAI(
